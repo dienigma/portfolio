@@ -8,15 +8,10 @@ export default function Contact() {
         <h3 className="mb-6 text-3xl font-bold">Get in touch</h3>
         <p className="mb-10 text-muted leading-relaxed">
           I&apos;m currently open to new opportunities. Whether you have a
-          question or just want to say hi, feel free to reach out.
+          question or just want to say hi, feel free to reach out on{' '}
+          <span className="text-primary">joshi.chinmay09@gmail.com.</span>
         </p>
         <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-          <a
-            href="mailto:joshi.chinmay09@gmail.com"
-            className="rounded-lg bg-primary px-6 py-3 text-sm font-medium text-white transition-opacity hover:opacity-90"
-          >
-            Say Hello
-          </a>
           <a
             href="https://github.com/dienigma"
             target="_blank"

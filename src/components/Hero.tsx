@@ -22,7 +22,7 @@ export default function Hero() {
             View My Work
           </a>
           <a
-            href="mailto:joshi.chinmay09@gmail.com"
+            href="#contact"
             className="rounded-lg border border-primary px-6 py-3 text-sm font-medium text-primary transition-colors hover:bg-primary hover:text-white"
           >
             Get In Touch
